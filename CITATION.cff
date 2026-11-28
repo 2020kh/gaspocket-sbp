@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article and the archived release."
+title: "gaspocket-sbp: forward modelling, inversion and identifiability analysis of sub-bottom profiler data over free gas in marine sediments"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Elmorabie
+    given-names: Khaled M.
+    affiliation: "Department of Mathematics, Faculty of Science, Tanta University, Egypt"
+    orcid: "https://orcid.org/0000-0003-0780-9032"
+repository-code: "https://github.com/<account>/gaspocket-sbp"   # TODO: repository URL
+# doi: 10.5281/zenodo.XXXXXXX                                    # TODO: Zenodo DOI of the release
+keywords: [shallow gas, sub-bottom profiler, reflectivity method, nonlinear inversion, uncertainty quantification, identifiability]
+preferred-citation:
+  type: article
+  title: "Quantifying free gas in marine sediments from sub-bottom profiler data: an open-source forward-modelling, inversion and identifiability framework"
+  authors:
+    - family-names: Elmorabie
+      given-names: Khaled M.
+  journal: "Computers & Geosciences"
+  status: submitted
+  year: 2026

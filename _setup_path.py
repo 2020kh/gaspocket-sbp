@@ -1,8 +1,8 @@
-"""Put the repository root on sys.path so that `gaspocket` is importable when the scripts
-are run from this folder without installing the package (`pip install -e .` also works)."""
+"""Put the repository root on sys.path so that `gaspocket` is importable without installation."""
 import pathlib
 import sys
 
-_root = str(pathlib.Path(__file__).resolve().parents[1])
-if _root not in sys.path:
-    sys.path.insert(0, _root)
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+FIGURES = ROOT / 'figures'

@@ -27,7 +27,7 @@ Every component is verified against an independent solution (propagator matrix, 
 Requirements: Python ≥ 3.10, NumPy ≥ 2.0, SciPy ≥ 1.11, Matplotlib ≥ 3.7. No compiled extensions.
 
 ```bash
-git clone https://github.com/<account>/gaspocket-sbp.git
+git clone https://github.com/2020kh/gaspocket-sbp.git
 cd gaspocket-sbp
 python -m pip install -r requirements.txt      # or: conda env create -f environment.yml
 python -m pip install -e .                       # optional; scripts also run without installing
